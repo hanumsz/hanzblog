@@ -705,9 +705,8 @@ html.no-scroll { overflow: hidden; }
   color: var(--plum);
   margin-bottom: 1.5rem;
 }
-.references ol {
+.references ul {
   list-style: none;
-  counter-reset: none;
   margin: 0;
   padding: 0;
 }
