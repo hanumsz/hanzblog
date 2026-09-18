@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>hanz | thinking out loud</title>
+<meta name="description" content="A little space where Hanum documents the things she's learning, the questions she's thinking about, and the ideas she can't stop coming back to.">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Fraunces:ital,opsz,wght@0,9..144,380..560;1,9..144,380..560&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="max site-header__inner">
+    <a href="index.html" class="wordmark">han<span>z</span></a>
+    <nav class="site-nav" aria-label="Primary">
+      <ul>
+        <li><a href="#latest">Latest</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+    </nav>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-panel" id="mobile-panel">
+    <ul>
+      <li><a href="#latest">Latest</a></li>
+      <li><a href="#about">About</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="max hero__grid">
+
+      <div class="hero__collage hero__collage--single" aria-hidden="false">
+        <button type="button" class="snap snap--solo" data-lightbox="assets/img/hero-main.jpg" data-lightbox-alt="Hanum standing on a beach at sunset, ocean and boats in the background." aria-label="View larger photo">
+          <img src="assets/img/hero-main.jpg" alt="Hanum standing on a beach at sunset, ocean and boats in the background.">
+        </button>
+      </div>
+
+      <div class="hero__content">
+        <span class="eyebrow">Thinking Out Loud</span>
+        <h1 class="hero__headline">Notes from a student who's <span class="mark">still figuring things out.</span></h1>
+        <p class="hero__greeting">Hi, I'm Hanum. I think a lot. So I write some of it down.</p>
+        <p class="hero__intro">A little space where I document the things I'm learning, the questions I'm thinking about, and the ideas I can't stop coming back to.</p>
+        <div class="hero__actions">
+          <a href="article.html" class="btn btn--on-dark">Read my latest <span class="btn__arrow">→</span></a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="latest" id="latest">
+    <div class="max">
+      <div class="section-head reveal">
+        <div>
+          <span class="eyebrow">Entry 001 · Latest</span>
+          <h2>From the notebook</h2>
+        </div>
+      </div>
+
+      <article class="entry-card reveal">
+        <a href="article.html" class="entry-card__media" aria-hidden="true" tabindex="-1">
+          <img src="assets/img/sketch-cover.jpg" alt="">
+        </a>
+        <div class="entry-card__body">
+          <div class="entry-card__meta">
+            <span>September 2026</span>
+            <span class="dot"></span>
+            <span>4 min read</span>
+          </div>
+          <h3 class="entry-card__title"><a href="article.html">How I Think, and Where I Get Stuck</a></h3>
+          <p class="entry-card__excerpt">A reflection on my thinking process: the plans I make, the way I explore too many options at once, and what happens when I can't stop looking for a better one.</p>
+          <a href="article.html" class="text-link entry-card__link">Continue reading <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="max about__grid">
+
+      <div class="about__photo reveal">
+        <button type="button" class="about__photo-frame" data-lightbox="assets/img/about.jpg" data-lightbox-alt="Hanum smiling on a rooftop at night, holding a bouquet of flowers." aria-label="View larger photo of Hanum">
+          <img src="assets/img/about.jpg" alt="Hanum smiling on a rooftop at night, holding a bouquet of flowers.">
+        </button>
+      </div>
+
+      <div class="about__text reveal">
+        <span class="eyebrow">About</span>
+        <h2>Still figuring it out, and that's kind of the point.</h2>
+        <p>I'm Hanum, a student who spends more time thinking than she probably should. Somewhere between classes, deadlines, and everything in between, I started writing things down because sometimes I need to put my thoughts into words before I can figure them out.</p>
+        <p>This isn't a place with all the answers. It's a space for what I'm learning, what I'm still working through, and the questions I keep coming back to.</p>
+        <p>If you're also somewhere in the middle of figuring it out, you're in good company here.</p>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="max">
+    <div class="site-footer__top">
+      <p class="site-footer__sign">hanz.<br>thinking out loud.</p>
+      <nav class="site-footer__nav" aria-label="Footer">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="#latest">Latest</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="site-footer__bottom">
+      <span>© 2026 Hanum. Written one thought at a time.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" hidden>
+  <div class="lightbox__backdrop" data-lightbox-close></div>
+  <div class="lightbox__dialog" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <button type="button" class="lightbox__close" data-lightbox-close aria-label="Close photo viewer">&times;</button>
+    <img class="lightbox__img" id="lightbox-img" src="" alt="">
+    <p class="lightbox__caption" id="lightbox-caption"></p>
+  </div>
+</div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
