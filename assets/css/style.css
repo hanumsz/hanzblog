@@ -741,3 +741,7 @@ html.no-scroll { overflow: hidden; }
 @media (min-width: 1024px) {
   .hero__collage { height: 460px; max-width: 460px; }
 }
+
+/* ---------- Multiple entries ---------- */
+.entry-card + .entry-card { margin-top: clamp(3rem, 6vw, 4.5rem); padding-top: clamp(3rem, 6vw, 4.5rem); border-top: 1px solid var(--line); }
+.article-hero--plain + .article-body .article-body__inner blockquote:first-child { margin-top: 0; }
